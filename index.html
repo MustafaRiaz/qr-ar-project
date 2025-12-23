@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>QR Code WebAR</title>
+
+    <!-- A-Frame -->
+    <script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+
+    <!-- AR.js -->
+    <script src="https://cdn.rawgit.com/jeromeetienne/AR.js/2.2.1/aframe/build/aframe-ar.js"></script>
+
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+
+  <body>
+    <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false;">
+      
+      <!-- Camera -->
+      <a-entity camera></a-entity>
+
+      <!-- 3D Object (for testing) -->
+      <a-box
+        position="0 0.5 -2"
+        rotation="0 45 0"
+        color="#4CC3D9"
+        scale="0.5 0.5 0.5">
+      </a-box>
+
+    </a-scene>
+  </body>
+</html>
