@@ -2,36 +2,26 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <title>Scan to View AR</title>
-
-  <!-- QR Code Library -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-
+  <title>Scan Marker for AR</title>
   <style>
     body {
       text-align: center;
       font-family: Arial, sans-serif;
-      margin-top: 50px;
     }
-    #qrcode {
-      margin-top: 30px;
+    img {
+      width: 300px;
+      margin-top: 20px;
     }
   </style>
 </head>
 <body>
 
-  <h1>Scan This QR Code</h1>
-  <p>Use your phone camera to see the 3D object</p>
+  <h1>Point Your Phone Camera at This Marker</h1>
 
-  <div id="qrcode"></div>
+  <!-- AR Marker -->
+  <img src="https://raw.githubusercontent.com/AR-js-org/AR.js/master/data/images/hiro.png" alt="AR Marker">
 
-  <script>
-    new QRCode(document.getElementById("qrcode"), {
-      text: "https://mustafariaz.github.io/qr-ar-project/ar.html",
-      width: 300,
-      height: 300
-    });
-  </script>
+  <p>Open AR on phone and point camera here</p>
 
 </body>
 </html>
